@@ -1,0 +1,861 @@
+{
+  "status": "success",
+  "message": "Fetched all players successfully",
+  "total_players": 20,
+  "database_info": {
+    "created_date": "2025-09-25",
+    "version": "1.0.0",
+    "description": "Top 20 international cricket players database with accurate statistics and comprehensive information",
+    "note": "Image URLs are placeholders. Replace with actual player photos as needed."
+  },
+  "players": [
+    {
+      "id": "virat-kohli",
+      "name": "Virat Kohli",
+      "country": "India",
+      "image": "https://i.ibb.co.com/ymg2yN6r/Virat-Kohli.png",
+      "category": "Batsman",
+      "rating": 95,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm medium",
+      "current_value_usd": 17000000,
+      "age": 35,
+      "matches_played": {
+        "test": 111,
+        "odi": 292,
+        "t20i": 115
+      },
+      "career_stats": {
+        "test": {
+          "runs": 8676,
+          "centuries": 29,
+          "average": 49.29,
+          "highest_score": 254
+        },
+        "odi": {
+          "runs": 13906,
+          "centuries": 50,
+          "average": 58.18,
+          "highest_score": 183
+        },
+        "t20i": {
+          "runs": 4037,
+          "centuries": 1,
+          "average": 48.69,
+          "strike_rate": 137.04
+        }
+      },
+      "specialty": "Chase Master",
+      "ipl_team": "Royal Challengers Bangalore",
+      "captain_experience": true
+    },
+    {
+      "id": "babar-azam",
+      "name": "Babar Azam",
+      "country": "Pakistan",
+      "image": "https://i.ibb.co.com/Tx6MHH14/Babar-Azam.png",
+      "category": "Batsman",
+      "rating": 92,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm off break",
+      "current_value_usd": 8500000,
+      "age": 29,
+      "matches_played": {
+        "test": 54,
+        "odi": 122,
+        "t20i": 119
+      },
+      "career_stats": {
+        "test": {
+          "runs": 3898,
+          "centuries": 10,
+          "average": 44.82,
+          "highest_score": 196
+        },
+        "odi": {
+          "runs": 5729,
+          "centuries": 19,
+          "average": 56.83,
+          "highest_score": 158
+        },
+        "t20i": {
+          "runs": 3485,
+          "centuries": 3,
+          "average": 40.51,
+          "strike_rate": 129.22
+        }
+      },
+      "specialty": "Consistent Scorer",
+      "psl_team": "Peshawar Zalmi",
+      "captain_experience": true
+    },
+    {
+      "id": "steve-smith",
+      "name": "Steven Smith",
+      "country": "Australia",
+      "image": "https://i.ibb.co.com/wZ9XYt31/Steven-Smith.png",
+      "category": "Batsman",
+      "rating": 90,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm leg break",
+      "current_value_usd": 12000000,
+      "age": 34,
+      "matches_played": {
+        "test": 109,
+        "odi": 155,
+        "t20i": 67
+      },
+      "career_stats": {
+        "test": {
+          "runs": 9685,
+          "centuries": 32,
+          "average": 56.97,
+          "highest_score": 239
+        },
+        "odi": {
+          "runs": 4939,
+          "centuries": 12,
+          "average": 43.34,
+          "highest_score": 164
+        },
+        "t20i": {
+          "runs": 1134,
+          "centuries": 0,
+          "average": 28.35,
+          "strike_rate": 126.03
+        }
+      },
+      "specialty": "Test Specialist",
+      "ipl_team": "Delhi Capitals",
+      "captain_experience": true
+    },
+    {
+      "id": "kane-williamson",
+      "name": "Kane Williamson",
+      "country": "New Zealand",
+      "image": "https://i.ibb.co.com/Wwx10Pq/Kane-Williamson.jpg",
+      "category": "Batsman",
+      "rating": 88,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm off break",
+      "current_value_usd": 9000000,
+      "age": 33,
+      "matches_played": {
+        "test": 97,
+        "odi": 161,
+        "t20i": 85
+      },
+      "career_stats": {
+        "test": {
+          "runs": 8743,
+          "centuries": 32,
+          "average": 54.31,
+          "highest_score": 251
+        },
+        "odi": {
+          "runs": 6173,
+          "centuries": 13,
+          "average": 47.48,
+          "highest_score": 148
+        },
+        "t20i": {
+          "runs": 2021,
+          "centuries": 0,
+          "average": 31.89,
+          "strike_rate": 125.23
+        }
+      },
+      "specialty": "Captain Cool",
+      "ipl_team": "Sunrisers Hyderabad",
+      "captain_experience": true
+    },
+    {
+      "id": "joe-root",
+      "name": "Joe Root",
+      "country": "England",
+      "image": "https://i.ibb.co.com/Xrq7cdqP/Joe-Root.webp",
+      "category": "Batsman",
+      "rating": 89,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm off break",
+      "current_value_usd": 10500000,
+      "age": 33,
+      "matches_played": {
+        "test": 146,
+        "odi": 171,
+        "t20i": 32
+      },
+      "career_stats": {
+        "test": {
+          "runs": 12377,
+          "centuries": 31,
+          "average": 49.34,
+          "highest_score": 254
+        },
+        "odi": {
+          "runs": 6323,
+          "centuries": 16,
+          "average": 47.33,
+          "highest_score": 133
+        },
+        "t20i": {
+          "runs": 893,
+          "centuries": 0,
+          "average": 35.72,
+          "strike_rate": 126.31
+        }
+      },
+      "specialty": "Run Machine",
+      "the_hundred_team": "Trent Rockets",
+      "captain_experience": true
+    },
+    {
+      "id": "rohit-sharma",
+      "name": "Rohit Sharma",
+      "country": "India",
+      "image": "https://i.ibb.co.com/Tx6MHH14/Babar-Azam.png",
+      "category": "Batsman",
+      "rating": 87,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm off break",
+      "current_value_usd": 15000000,
+      "age": 36,
+      "matches_played": {
+        "test": 63,
+        "odi": 265,
+        "t20i": 148
+      },
+      "career_stats": {
+        "test": {
+          "runs": 4301,
+          "centuries": 11,
+          "average": 46.26,
+          "highest_score": 212
+        },
+        "odi": {
+          "runs": 10709,
+          "centuries": 31,
+          "average": 49.27,
+          "highest_score": 264
+        },
+        "t20i": {
+          "runs": 3853,
+          "centuries": 4,
+          "average": 31.32,
+          "strike_rate": 139.24
+        }
+      },
+      "specialty": "Hitman",
+      "ipl_team": "Mumbai Indians",
+      "captain_experience": true
+    },
+    {
+      "id": "ben-stokes",
+      "name": "Ben Stokes",
+      "country": "England",
+      "image": "https://i.ibb.co.com/ymg2yN6r/Virat-Kohli.png",
+      "category": "All-rounder",
+      "rating": 91,
+      "batting_style": "Left-handed",
+      "bowling_style": "Right-arm fast-medium",
+      "current_value_usd": 16500000,
+      "age": 32,
+      "matches_played": {
+        "test": 104,
+        "odi": 113,
+        "t20i": 43
+      },
+      "career_stats": {
+        "test": {
+          "runs": 6154,
+          "centuries": 13,
+          "average": 35.89,
+          "highest_score": 258,
+          "wickets": 196,
+          "bowling_average": 32.93
+        },
+        "odi": {
+          "runs": 2919,
+          "centuries": 3,
+          "average": 38.42,
+          "highest_score": 102,
+          "wickets": 74,
+          "bowling_average": 42.39
+        },
+        "t20i": {
+          "runs": 790,
+          "centuries": 0,
+          "average": 24.06,
+          "strike_rate": 136.65,
+          "wickets": 28,
+          "bowling_average": 29.71
+        }
+      },
+      "specialty": "Match Winner",
+      "ipl_team": "Chennai Super Kings",
+      "captain_experience": true
+    },
+    {
+      "id": "ravindra-jadeja",
+      "name": "Ravindra Jadeja",
+      "country": "India",
+      "image": "https://i.ibb.co.com/wZ9XYt31/Steven-Smith.png",
+      "category": "All-rounder",
+      "rating": 86,
+      "batting_style": "Left-handed",
+      "bowling_style": "Left-arm orthodox",
+      "current_value_usd": 10000000,
+      "age": 35,
+      "matches_played": {
+        "test": 73,
+        "odi": 197,
+        "t20i": 74
+      },
+      "career_stats": {
+        "test": {
+          "runs": 2804,
+          "centuries": 4,
+          "average": 35.12,
+          "highest_score": 175,
+          "wickets": 294,
+          "bowling_average": 24.63
+        },
+        "odi": {
+          "runs": 2756,
+          "centuries": 0,
+          "average": 32.17,
+          "highest_score": 87,
+          "wickets": 220,
+          "bowling_average": 36.25
+        },
+        "t20i": {
+          "runs": 515,
+          "centuries": 0,
+          "average": 22.39,
+          "strike_rate": 127.47,
+          "wickets": 54,
+          "bowling_average": 29.85
+        }
+      },
+      "specialty": "Sir Jadeja",
+      "ipl_team": "Chennai Super Kings",
+      "captain_experience": false
+    },
+    {
+      "id": "jasprit-bumrah",
+      "name": "Jasprit Bumrah",
+      "country": "India",
+      "image": "https://i.ibb.co.com/Tx6MHH14/Babar-Azam.png",
+      "category": "Bowler",
+      "rating": 93,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm fast",
+      "current_value_usd": 12000000,
+      "age": 30,
+      "matches_played": {
+        "test": 36,
+        "odi": 89,
+        "t20i": 70
+      },
+      "career_stats": {
+        "test": {
+          "wickets": 159,
+          "bowling_average": 20.06,
+          "best_bowling": "6/27",
+          "economy": 2.69
+        },
+        "odi": {
+          "wickets": 149,
+          "bowling_average": 24.43,
+          "best_bowling": "6/19",
+          "economy": 4.64
+        },
+        "t20i": {
+          "wickets": 70,
+          "bowling_average": 20.22,
+          "best_bowling": "3/11",
+          "economy": 6.62
+        }
+      },
+      "specialty": "Death Bowling Expert",
+      "ipl_team": "Mumbai Indians",
+      "captain_experience": false
+    },
+    {
+      "id": "mitchell-starc",
+      "name": "Mitchell Starc",
+      "country": "Australia",
+      "image": "https://i.ibb.co.com/ymg2yN6r/Virat-Kohli.png",
+      "category": "Bowler",
+      "rating": 90,
+      "batting_style": "Left-handed",
+      "bowling_style": "Left-arm fast",
+      "current_value_usd": 24750000,
+      "age": 34,
+      "matches_played": {
+        "test": 89,
+        "odi": 116,
+        "t20i": 57
+      },
+      "career_stats": {
+        "test": {
+          "wickets": 358,
+          "bowling_average": 27.73,
+          "best_bowling": "6/66",
+          "economy": 3.25
+        },
+        "odi": {
+          "wickets": 230,
+          "bowling_average": 22.85,
+          "best_bowling": "6/28",
+          "economy": 4.88
+        },
+        "t20i": {
+          "wickets": 51,
+          "bowling_average": 25.84,
+          "best_bowling": "4/15",
+          "economy": 7.14
+        }
+      },
+      "specialty": "Yorker King",
+      "ipl_team": "Kolkata Knight Riders",
+      "captain_experience": false
+    },
+    {
+      "id": "rashid-khan",
+      "name": "Rashid Khan",
+      "country": "Afghanistan",
+      "image": "https://i.ibb.co.com/Tx6MHH14/Babar-Azam.png",
+      "category": "Bowler",
+      "rating": 88,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm leg break",
+      "current_value_usd": 15000000,
+      "age": 25,
+      "matches_played": {
+        "test": 7,
+        "odi": 99,
+        "t20i": 87
+      },
+      "career_stats": {
+        "test": {
+          "wickets": 34,
+          "bowling_average": 23.17,
+          "best_bowling": "7/18",
+          "economy": 3.1
+        },
+        "odi": {
+          "wickets": 170,
+          "bowling_average": 18.69,
+          "best_bowling": "7/18",
+          "economy": 4.28
+        },
+        "t20i": {
+          "wickets": 143,
+          "bowling_average": 12.62,
+          "best_bowling": "5/3",
+          "economy": 6.14
+        }
+      },
+      "specialty": "Leg Spin Wizard",
+      "ipl_team": "Gujarat Titans",
+      "captain_experience": true
+    },
+    {
+      "id": "ms-dhoni",
+      "name": "MS Dhoni",
+      "country": "India",
+      "image": "https://i.ibb.co.com/ymg2yN6r/Virat-Kohli.png",
+      "category": "Wicket-keeper",
+      "rating": 94,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm medium",
+      "current_value_usd": 12000000,
+      "age": 42,
+      "matches_played": {
+        "test": 90,
+        "odi": 350,
+        "t20i": 98
+      },
+      "career_stats": {
+        "test": {
+          "runs": 4876,
+          "centuries": 6,
+          "average": 38.09,
+          "highest_score": 224,
+          "dismissals": 294,
+          "stumpings": 38
+        },
+        "odi": {
+          "runs": 10773,
+          "centuries": 10,
+          "average": 50.58,
+          "highest_score": 183,
+          "dismissals": 444,
+          "stumpings": 123
+        },
+        "t20i": {
+          "runs": 1617,
+          "centuries": 0,
+          "average": 37.6,
+          "strike_rate": 126.13,
+          "dismissals": 91,
+          "stumpings": 34
+        }
+      },
+      "specialty": "Captain Cool",
+      "ipl_team": "Chennai Super Kings",
+      "captain_experience": true
+    },
+    {
+      "id": "jos-buttler",
+      "name": "Jos Buttler",
+      "country": "England",
+      "image": "https://i.ibb.co.com/Tx6MHH14/Babar-Azam.png",
+      "category": "Wicket-keeper",
+      "rating": 85,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm off break",
+      "current_value_usd": 10000000,
+      "age": 33,
+      "matches_played": {
+        "test": 57,
+        "odi": 162,
+        "t20i": 117
+      },
+      "career_stats": {
+        "test": {
+          "runs": 2856,
+          "centuries": 2,
+          "average": 32.44,
+          "highest_score": 152,
+          "dismissals": 176,
+          "stumpings": 5
+        },
+        "odi": {
+          "runs": 4120,
+          "centuries": 2,
+          "average": 40.79,
+          "highest_score": 150,
+          "dismissals": 130,
+          "stumpings": 7
+        },
+        "t20i": {
+          "runs": 2590,
+          "centuries": 1,
+          "average": 34.53,
+          "strike_rate": 140.22,
+          "dismissals": 85,
+          "stumpings": 16
+        }
+      },
+      "specialty": "Explosive Batsman",
+      "ipl_team": "Rajasthan Royals",
+      "captain_experience": true
+    },
+    {
+      "id": "pat-cummins",
+      "name": "Pat Cummins",
+      "country": "Australia",
+      "image": "https://i.ibb.co.com/wZ9XYt31/Steven-Smith.png",
+      "category": "Bowler",
+      "rating": 91,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm fast",
+      "current_value_usd": 20500000,
+      "age": 31,
+      "matches_played": {
+        "test": 63,
+        "odi": 95,
+        "t20i": 35
+      },
+      "career_stats": {
+        "test": {
+          "runs": 1063,
+          "highest_score": 92,
+          "average": 20.05,
+          "wickets": 269,
+          "bowling_average": 22.55,
+          "best_bowling": "6/23"
+        },
+        "odi": {
+          "runs": 393,
+          "highest_score": 44,
+          "average": 14.92,
+          "wickets": 171,
+          "bowling_average": 25.42,
+          "best_bowling": "5/70"
+        },
+        "t20i": {
+          "runs": 89,
+          "highest_score": 28,
+          "average": 14.83,
+          "wickets": 52,
+          "bowling_average": 21.63,
+          "best_bowling": "3/28"
+        }
+      },
+      "specialty": "Captain Fantastic",
+      "ipl_team": "Sunrisers Hyderabad",
+      "captain_experience": true
+    },
+    {
+      "id": "shaheen-afridi",
+      "name": "Shaheen Afridi",
+      "country": "Pakistan",
+      "image": "https://i.ibb.co.com/Tx6MHH14/Babar-Azam.png",
+      "category": "Bowler",
+      "rating": 86,
+      "batting_style": "Left-handed",
+      "bowling_style": "Left-arm fast",
+      "current_value_usd": 20000000,
+      "age": 24,
+      "matches_played": {
+        "test": 31,
+        "odi": 54,
+        "t20i": 68
+      },
+      "career_stats": {
+        "test": {
+          "wickets": 112,
+          "bowling_average": 22.2,
+          "best_bowling": "6/35",
+          "economy": 3.17
+        },
+        "odi": {
+          "wickets": 103,
+          "bowling_average": 22.73,
+          "best_bowling": "6/35",
+          "economy": 5.11
+        },
+        "t20i": {
+          "wickets": 97,
+          "bowling_average": 18.8,
+          "best_bowling": "4/22",
+          "economy": 7.32
+        }
+      },
+      "specialty": "Left Arm Express",
+      "psl_team": "Lahore Qalandars",
+      "captain_experience": false
+    },
+    {
+      "id": "rishabh-pant",
+      "name": "Rishabh Pant",
+      "country": "India",
+      "image": "https://i.ibb.co.com/ymg2yN6r/Virat-Kohli.png",
+      "category": "Wicket-keeper",
+      "rating": 83,
+      "batting_style": "Left-handed",
+      "bowling_style": "Right-arm off break",
+      "current_value_usd": 27000000,
+      "age": 26,
+      "matches_played": {
+        "test": 33,
+        "odi": 30,
+        "t20i": 66
+      },
+      "career_stats": {
+        "test": {
+          "runs": 2271,
+          "centuries": 5,
+          "average": 43.67,
+          "highest_score": 159,
+          "dismissals": 129,
+          "stumpings": 12
+        },
+        "odi": {
+          "runs": 865,
+          "centuries": 1,
+          "average": 33.27,
+          "highest_score": 125,
+          "dismissals": 25,
+          "stumpings": 2
+        },
+        "t20i": {
+          "runs": 987,
+          "centuries": 0,
+          "average": 22.43,
+          "strike_rate": 126.38,
+          "dismissals": 34,
+          "stumpings": 1
+        }
+      },
+      "specialty": "Fearless Batsman",
+      "ipl_team": "Delhi Capitals",
+      "captain_experience": false
+    },
+    {
+      "id": "david-warner",
+      "name": "David Warner",
+      "country": "Australia",
+      "image": "https://i.ibb.co.com/wZ9XYt31/Steven-Smith.png",
+      "category": "Batsman",
+      "rating": 85,
+      "batting_style": "Left-handed",
+      "bowling_style": "Right-arm leg break",
+      "current_value_usd": 6500000,
+      "age": 37,
+      "matches_played": {
+        "test": 112,
+        "odi": 139,
+        "t20i": 110
+      },
+      "career_stats": {
+        "test": {
+          "runs": 8786,
+          "centuries": 26,
+          "average": 44.59,
+          "highest_score": 335
+        },
+        "odi": {
+          "runs": 6007,
+          "centuries": 22,
+          "average": 45.3,
+          "highest_score": 179
+        },
+        "t20i": {
+          "runs": 3155,
+          "centuries": 1,
+          "average": 33.72,
+          "strike_rate": 139.96
+        }
+      },
+      "specialty": "Explosive Opener",
+      "ipl_team": "Delhi Capitals",
+      "captain_experience": false
+    },
+    {
+      "id": "trent-boult",
+      "name": "Trent Boult",
+      "country": "New Zealand",
+      "image": "https://i.ibb.co.com/ymg2yN6r/Virat-Kohli.png",
+      "category": "Bowler",
+      "rating": 87,
+      "batting_style": "Left-handed",
+      "bowling_style": "Left-arm fast-medium",
+      "current_value_usd": 8000000,
+      "age": 34,
+      "matches_played": {
+        "test": 78,
+        "odi": 93,
+        "t20i": 62
+      },
+      "career_stats": {
+        "test": {
+          "wickets": 317,
+          "bowling_average": 27.49,
+          "best_bowling": "7/34",
+          "economy": 3.13
+        },
+        "odi": {
+          "wickets": 169,
+          "bowling_average": 25.09,
+          "best_bowling": "5/21",
+          "economy": 5.07
+        },
+        "t20i": {
+          "wickets": 62,
+          "bowling_average": 21.29,
+          "best_bowling": "4/21",
+          "economy": 7.72
+        }
+      },
+      "specialty": "Swing Master",
+      "ipl_team": "Rajasthan Royals",
+      "captain_experience": false
+    },
+    {
+      "id": "glenn-maxwell",
+      "name": "Glenn Maxwell",
+      "country": "Australia",
+      "image": "https://i.ibb.co.com/wZ9XYt31/Steven-Smith.png",
+      "category": "All-rounder",
+      "rating": 81,
+      "batting_style": "Right-handed",
+      "bowling_style": "Right-arm off break",
+      "current_value_usd": 11000000,
+      "age": 35,
+      "matches_played": {
+        "test": 7,
+        "odi": 137,
+        "t20i": 102
+      },
+      "career_stats": {
+        "test": {
+          "runs": 339,
+          "centuries": 0,
+          "average": 26.07,
+          "highest_score": 104,
+          "wickets": 4,
+          "bowling_average": 154.75
+        },
+        "odi": {
+          "runs": 3727,
+          "centuries": 4,
+          "average": 33.39,
+          "highest_score": 201,
+          "wickets": 58,
+          "bowling_average": 42.84
+        },
+        "t20i": {
+          "runs": 2134,
+          "centuries": 0,
+          "average": 29.08,
+          "strike_rate": 154.7,
+          "wickets": 29,
+          "bowling_average": 31.24
+        }
+      },
+      "specialty": "Big Show",
+      "ipl_team": "Royal Challengers Bangalore",
+      "captain_experience": false
+    },
+    {
+      "id": "shakib-al-hasan",
+      "name": "Shakib Al Hasan",
+      "country": "Bangladesh",
+      "image": "https://i.ibb.co.com/Wwx10Pq/Kane-Williamson.jpg",
+      "category": "All-rounder",
+      "rating": 84,
+      "batting_style": "Left-handed",
+      "bowling_style": "Left-arm orthodox",
+      "current_value_usd": 4500000,
+      "age": 37,
+      "matches_played": {
+        "test": 71,
+        "odi": 247,
+        "t20i": 129
+      },
+      "career_stats": {
+        "test": {
+          "runs": 4609,
+          "centuries": 5,
+          "average": 39.55,
+          "highest_score": 217,
+          "wickets": 237,
+          "bowling_average": 31.07
+        },
+        "odi": {
+          "runs": 7570,
+          "centuries": 9,
+          "average": 37.99,
+          "highest_score": 124,
+          "wickets": 317,
+          "bowling_average": 29.4
+        },
+        "t20i": {
+          "runs": 2551,
+          "centuries": 0,
+          "average": 23.19,
+          "strike_rate": 119.33,
+          "wickets": 149,
+          "bowling_average": 20.34
+        }
+      },
+      "specialty": "Complete All-rounder",
+      "ipl_team": "Kolkata Knight Riders",
+      "captain_experience": true
+    }
+  ]
+}
